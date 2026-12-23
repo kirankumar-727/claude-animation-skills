@@ -1,0 +1,18 @@
+{
+  "project": "pressure-cooker",
+  "language": "kn-IN",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "target_duration_seconds": 75},
+  "audio": {
+    "voiceover": "audio/vo.wav",
+    "timings": "audio/vo.words.json",
+    "captions": "audio/captions.json"
+  },
+  "scenes": [
+    {"id":"S01","start":0,"end":5,"engine":"zach-d-films","purpose":"Open on a recognizable pressure cooker in action","visual_action":"Steam pulses from the regulator; camera pushes in","on_screen_text":"ಕೂಕರ್ ಏಕೆ ಸೀಟಿ ಹೊಡೆಯುತ್ತದೆ?","review_status":"planned"},
+    {"id":"S02","start":5,"end":14,"engine":"zach-d-films","purpose":"Reveal the internal environment","visual_action":"Transition through the lid into the cooker interior","on_screen_text":"","review_status":"planned"},
+    {"id":"S03","start":14,"end":28,"engine":"breakdown","purpose":"Explain boiling and pressure build-up","visual_action":"Show water, steam, pressure and sealed lid in a clear cutaway","on_screen_text":"ಒತ್ತಡ ಹೆಚ್ಚಾದಂತೆ...","review_status":"planned"},
+    {"id":"S04","start":28,"end":43,"engine":"zach-d-films","purpose":"Demonstrate the regulator mechanism","visual_action":"Steam lifts the regulator and escapes through the vent","on_screen_text":"ಹಬೆಯ ಒತ್ತಡ","review_status":"planned"},
+    {"id":"S05","start":43,"end":58,"engine":"graph","purpose":"Clarify pressure and boiling-point relationship","visual_action":"Show a labelled relationship graphic; use values only after source verification","on_screen_text":"","review_status":"planned"},
+    {"id":"S06","start":58,"end":75,"engine":"zach-d-films","purpose":"Return to the complete cooker and deliver the payoff","visual_action":"Steam release settles; camera pulls back to the kitchen","on_screen_text":"","review_status":"planned"}
+  ]
+}
