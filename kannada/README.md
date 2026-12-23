@@ -6,14 +6,13 @@ A separate compatibility layer for producing 60–90 second Kannada explainer Re
 
 1. Write script.json as a UTF-8 JSON array, one Kannada sentence per item.
 2. Generate narration with the existing ElevenLabs helper or ElevenLabs app. Kannada is listed for Eleven v3 and Eleven v4; Multilingual v2 does not list Kannada. The repository helper defaults to Multilingual v2, so explicitly set ELEVEN_MODEL=eleven_v3 for the first API audition. Save the approved take as audio/vo.wav (convert MP3 with FFmpeg if needed).
+3. For an API audition, run the existing ElevenLabs helper from the reel folder with ELEVEN_MODEL=eleven_v3 and ELEVENLABS_API_KEY configured. Review the Kannada pronunciation before accepting the take.
 4. Generate Kannada-aware word timings:
 
 ~~~bash
 pip install faster-whisper
 python kannada/align.py audio/vo.wav --script script.json --model small
 ~~~
-
-3. For an ElevenLabs API voice audition, from the reel folder run the existing helper with ELEVEN_MODEL=eleven_v3 and ELEVENLABS_API_KEY configured. Generate a WAV/MP3 take, then convert it to audio/vo.wav with FFmpeg. Review the Kannada pronunciation before accepting the take.
 
 5. Generate readable caption beats:
 
